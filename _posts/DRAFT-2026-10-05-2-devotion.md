@@ -1,11 +1,21 @@
-_[Sometime in September]_
+---
+layout: post
+author: Erika's Husband
+title: "Bodies in Motion in Pursuit of Devotion(s)"
+---
+
+<figure style="text-align: center;">
+	<img src="{{ "assets/images/because-you-love-to-be-loved-cassie-howard.gif" | relative_url }}" alt="A clip of Cassie and Maddy, characters from the T.V. show Euphoria, sitting in a hot tub. Maddy tells Cassie: _Because you love to be loved._" style="max-width:75%; height:auto;">
+	<figcaption style="font-style: italic; font-size: 0.9em;">Because you love to be loved...</figcaption>
+</figure>
+
+_[The following events occurred sometime in September of 2026.]_
 
 What is the first thing you think of when you wake in the morning? What is the last thing you think about at night? I call this devotion: what occupies your mind subconsciously. Wake up and work. Spend the day crafting, perfecting. Spend the nights dreaming of more. What are you willing to give for a dream? What are you willing to sacrifice?
 
 It is of upmost importance that I immerse myself in the output of creatives. It's why I'm constantly listening to music or reading - by internalizing the fruits of other's labor, I hope that it will propel me to enter my own state of creativity, to produce admirable work, any work actually, nobody has to like it, but it has to exist for anyone to form an opinion at all. The hardest part is getting starting, forcing myself past my own inhibitions and hesitations - will this writing be good, will it be worth it at all - questions that I ignore, put pen to paper. The 2nd hardest part is finishing. I can start drafts upon drafts, but crafting a body until it stands on its on is where I find trouble. Yes, that is why I declared October, Blogtober. Pretend it's still Blogtober. 
 
 ---
-
 
 I understand theatre kids now, the memorization of the songs, the constant outbursts of music, cosplay, long Reddit threads, general obsession. I understand it all after seeing _Les Misérables_ at the Phoenix Theatre Company. This time, I went with Johnny and his friend Jean to the production. On the stage, I was witness to the dedication to perfection, watching the actors transition between pivotal moments through song and dance. The highlight to me was Éponine's heartache - a woman written to be destroyed by unfulfilled desire. It's not often that woman are written as losers - usually it's men we see stuck in the "friendzone." I was captivated yet sad to see Éponine pine endlessly, and ultimately, <details><summary> Spoilers! die without achieving romantic love. Captivated, because I love to see woman characters experience emotions that are relatable. Sad, because to see her demise on the stage in the arms of Marius hurt my heart, she was loved by him, but it would never be in the way she wanted - did this make her selfish, to ask for something he couldn't give? The musical always ends the same, with her broken heart. </summary></details> Poor Éponine! 
 
@@ -27,7 +37,7 @@ Afterwards, Maya, Lanae, Joyce, and I took a group picture and headed out to _Th
 
 ---
 
-_Some days later..._
+_[Some days later...]_
 
 Today, we phenomenal Black women (Joyce, Maya, Lanae, and I) moved the last of Joyce's belongings to her new apartment. The laborious task was an exercise in using our bodies for practical purposes, through sweat, through tears, through the hot (but not too hot - I love how Phoenix dips lightly into fall. Those low 90's feel blissful, and I will argue with no one about this.) sun stabbing our skin. In the middle of moving, a nice man with a sparkling stud earring, fresh haircut, and tattoos generously assisted us with lifting some furniture into the truck. It seemed he had just went on a lunch run, and Lanae guarded his Subway sandwich with her life. Did I ask "smash or pass" in the elevator as he left? Maybe so! Did he hear? Hopefully not! Maya drove the moving truck to the new apartment, and once we finally moved everything from truck to garage, Lanae and I moped on the couch, waiting for Maya, who took off to retrieve her misplaced phone, and Joyce, who was returning the moving truck. We had worked so hard and time was moving so slowly, hunger was eating us alive, it seemed like the minutes had turned into days, and there was nothing left to do but lament the emptiness we felt, until finally the girls returned, and we went down to Mesa for a masterful dinner. We sat at a Chinese restaurant in Mesa's Mekong Plaza, where I ordered a platter of noodles that was an absurd portion. The experience felt oddly nostalgic, but I brushed off those wispy feelings. Then, we went to a shaved ice cream shop for dessert, where we discussed who was the most neurodivergent in our group. Regardless of any complaints or disagreements, I have decided that it is me!
 
