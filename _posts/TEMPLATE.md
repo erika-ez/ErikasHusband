@@ -13,7 +13,7 @@ published: false # delete this line (or set to true) to publish
 
 <figure style="text-align: center;">
 	<img src="{{ "assets/images/IMAGE_NAME.JPEG" | relative_url }}" alt="ALT TEXT" style="max-width:100%; height:auto;">
-	<figcaption style="font-style: italic; font-size: 0.9em;">CAPTION</figcaption>
+	<figcaption style="font-style: italic; font-size: 0.9em; text-align: center;">CAPTION</figcaption>
 </figure>
 
 **_<center>[The following events occurred sometime in MONTH of YEAR.]</center>_**
@@ -28,7 +28,7 @@ PARAGRAPH with an [_inline link_](https://LINK) and a <span class="spoiler" tabi
 
 <figure style="text-align: center;">
 	<img src="{{ "assets/images/IMAGE_NAME.JPEG" | relative_url }}" alt="ALT TEXT" style="max-width:75%; height:auto;">
-	<figcaption style="font-style: italic; font-size: 0.9em;">CAPTION</figcaption>
+	<figcaption style="font-style: italic; font-size: 0.9em; text-align: center;">CAPTION</figcaption>
 </figure>
 
 _LYRIC LINE ONE<br>
